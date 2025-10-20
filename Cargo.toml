@@ -1,0 +1,10 @@
+[package]
+name = "piohelp"
+version = "0.1.1"
+edition = "2024"
+description = "Little helper to create a library template on Platformio project."
+repository = "https://github.com/Noklm/piohelp/tree/main"
+license = "MIT"
+
+[dependencies]
+clap = { version = "4.5.49", features = ["derive"] }
