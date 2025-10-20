@@ -1,6 +1,6 @@
 [package]
 name = "piohelp"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "Little helper to create a library template on Platformio project."
 repository = "https://github.com/Noklm/piohelp/tree/main"
